@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src https://images.unsplash.com; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07080a">
+  <title>DRIVE — Porsche 911</title>
+  <style>
+    *{box-sizing:border-box}html,body{width:100%;height:100%;margin:0}body{overflow:hidden;background:#07080a;color:#f3f4f5;font-family:Manrope,Arial,sans-serif}a{color:inherit;text-decoration:none}
+    .page{position:relative;width:100%;height:100%;min-height:560px;overflow:hidden;background:#07080a;isolation:isolate}
+    .car{position:absolute;z-index:-2;right:-1%;top:0;width:68%;height:100%;object-fit:cover;object-position:48% center;filter:brightness(.8) contrast(1.09) saturate(.7);animation:carReveal 1.5s ease both}
+    .page:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#07080a 0%,#07080af2 25%,#07080a9c 47%,#07080a17 76%),linear-gradient(0deg,#07080a 0%,transparent 20%,#07080a52 100%)}
+    .page:after{content:"";position:absolute;z-index:-1;right:8%;top:51%;width:41%;height:30%;transform:translateY(-50%);background:radial-gradient(ellipse at 25% 50%,#d9e9f02c,transparent 29%);filter:blur(24px);animation:lights 5s ease-in-out infinite;pointer-events:none}
+    @keyframes lights{0%,100%{opacity:.23}47%{opacity:.58}52%{opacity:.92}57%{opacity:.24}63%{opacity:.7}}
+    @keyframes carReveal{from{opacity:0;transform:scale(1.045)}to{opacity:1;transform:scale(1)}}
+    .header{height:70px;margin:0 clamp(24px,6.6vw,102px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff20;position:relative;z-index:2}.brand{font-size:11px;letter-spacing:.2em;font-weight:800}.brand-mark{font-size:15px;margin-right:7px;color:#d5dae0}.nav{display:flex;align-items:center;gap:clamp(18px,3vw,42px);font-size:9px;color:#c3c6ca}.nav a{transition:color .2s}.nav a:hover{color:white}.nav .pill{border:1px solid #ffffff68;border-radius:99px;padding:8px 15px;color:#eee}
+    .copy{position:absolute;left:clamp(26px,6.6vw,102px);top:49%;transform:translateY(-45%);width:min(48%,600px);z-index:1}.kicker{font-size:8px;letter-spacing:.23em;text-transform:uppercase;color:#9da3aa;font-weight:700}.title{font-size:clamp(57px,8.3vw,116px);line-height:.88;letter-spacing:-.09em;font-weight:500;margin:18px 0 10px;white-space:nowrap}.title em{font-style:normal;color:#bbc2c9}.sub{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#c2c5c8}.button{display:inline-flex;align-items:center;gap:18px;margin-top:25px;padding:12px 15px;background:#e5e8e9;color:#111316;font-size:8px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-radius:2px;transition:background .2s,transform .2s}.button:hover{background:#fff;transform:translateY(-2px)}.button span{font-size:14px;font-weight:500}
+    .car-name{position:absolute;right:clamp(25px,6.6vw,102px);bottom:42px;z-index:1;text-align:right}.car-name strong{display:block;font-size:9px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}.car-name span{display:block;margin-top:5px;font-size:7px;letter-spacing:.18em;color:#a1a5aa;text-transform:uppercase}.car-name:after{content:"";display:block;width:30px;height:1px;background:#d8dde1;margin:9px 0 0 auto}.sound{position:absolute;left:clamp(26px,6.6vw,102px);bottom:36px;z-index:1;color:#999da2;font-size:7px;letter-spacing:.17em;text-transform:uppercase}.sound i{display:inline-block;width:5px;height:5px;background:#cdd1d5;border-radius:50%;margin:0 8px 1px 0}
+    @media(max-width:680px){.page{min-height:600px}.car{width:100%;right:-10%;object-position:56% center;opacity:.8}.page:before{background:linear-gradient(90deg,#07080af5 0%,#07080ac9 45%,#07080a50 100%),linear-gradient(0deg,#07080a 0%,transparent 30%,#07080a70 100%)}.header{height:62px;margin:0 20px}.brand{font-size:9px}.nav{gap:11px;font-size:7px}.nav>a:not(.pill){display:none}.nav .pill{padding:7px 10px}.copy{left:22px;top:47%;width:calc(100% - 40px)}.title{font-size:clamp(51px,14vw,88px)}.kicker,.sub{font-size:7px}.button{margin-top:21px}.sound{left:22px;bottom:27px}.car-name{right:20px;bottom:27px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <img class="car" src="https://images.unsplash.com/photo-1657963081505-005f190018b3?auto=format&fit=crop&w=2400&q=90" alt="Чорний Porsche 911 у темному гаражі">
+    <header class="header"><span class="brand">✕ &nbsp;DRIVE</span><nav class="nav" aria-label="Навігація"><a class="pill" href="index.html#works">← До портфоліо</a></nav></header>
+    <section class="copy" id="car">
+      <div class="kicker">Мистецтво швидкості</div>
+      <h1 class="title">PORSCH<em>E</em><br>911.</h1>
+      <div class="sub">Створена для руху</div>
+      <a class="button" id="order" href="index.html#works">До портфоліо <span>↗</span></a>
+    </section>
+    <div class="sound"><i></i>Звук вимкнено</div>
+    <div class="car-name" id="contact"><strong>911 Turbo S</strong><span>Інженерія без компромісів</span></div>
+  </main>
+</body>
+</html>
