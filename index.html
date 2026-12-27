@@ -56,6 +56,24 @@
 .flower.is-lit{filter:brightness(1.25);scale:var(--bloom-scale,1)}
 @media(max-width:700px){.flower:nth-of-type(3n){display:none}}
 @media(pointer:coarse),(prefers-reduced-motion:reduce){.field:after{display:none}.flower{transition:none}}
+
+.site-sample{transition:border-color .2s,transform .2s}
+.site-sample:hover{border-color:#ffffff70;transform:translateY(-3px)}
+.site-sample:focus-visible{outline:2px solid #d9caff;outline-offset:3px}
+.site-shot{position:relative;isolation:isolate;height:clamp(190px,27vw,270px);overflow:hidden;padding:clamp(14px,2.5vw,25px);display:flex;flex-direction:column;justify-content:center}
+.site-shot:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+.site-shot img{position:absolute;z-index:-2;right:0;bottom:0;width:62%;height:80%;object-fit:contain;object-position:right bottom}
+.torq-shot{background:radial-gradient(ellipse at 75% 60%,#4d2536,#1b1119 50%,#09090c 90%);color:#f6edf1}
+.torq-shot:after{background:linear-gradient(90deg,#100d13 0%,#100d13a8 35%,transparent 66%)}
+.opre-shot{background:radial-gradient(ellipse at 75% 50%,#50765e,#174a3b 46%,#0b342b 90%);color:#f8f2e9}
+.opre-shot:after{background:linear-gradient(90deg,#0b342b 0%,#0b342bb5 34%,transparent 68%)}
+.shot-brand{position:absolute;top:13px;left:18px;font-size:16px;font-weight:800;letter-spacing:-.05em}
+.shot-brand small{font-size:8px;letter-spacing:.1em;color:#cda2b2}.shot-brand span{color:#d5a36f}
+.shot-copy{max-width:57%;font-size:clamp(20px,3vw,37px);font-weight:700;line-height:1.02;letter-spacing:-.055em}
+.shot-copy em{font-family:Georgia,serif;font-weight:400;color:#e3bb99}
+.opre-shot img{width:53%;height:83%;object-fit:contain;object-position:right bottom}
+@media(max-width:700px){.site-shot{height:210px}.shot-copy{font-size:25px}.shot-brand{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.site-sample{transition:none}}
 </style>
 </head>
 <body>
@@ -74,7 +92,19 @@
 <section class="section process" id="process"><div class="wrap"><div class="kicker">Етапи роботи</div><h2>Як я працюю</h2><div class="steps"><article class="step"><div class="num">01</div><h3>Заявка</h3><p>Обговорюємо вашу ідею та цілі.</p></article><article class="step"><div class="num">02</div><h3>План</h3><p>Узгоджуємо обсяг, терміни та вартість.</p></article><article class="step"><div class="num">03</div><h3>Дизайн</h3><p>Створюю макет та враховую побажання.</p></article><article class="step"><div class="num">04</div><h3>Готово</h3><p>Передаю результат і матеріали проєкту.</p></article></div></div></section>
 <section class="section contact" id="contact"><div class="wrap"><div class="kicker">Контакт</div><h2>Обговорімо проєкт</h2><div class="socials"><a class="pill" href="https://instagram.com/kirdesign.ats" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="pill" href="https://t.me/nikyliah" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div><div class="footer">Дизайнер · портфоліо</div></div></section>
 </main>
-<div class="panel" id="sites-panel" popover aria-labelledby="sites-title"><div class="panel-head"><h2 id="sites-title">Мої сайти</h2><button type="button" popovertarget="sites-panel" popovertargetaction="hide" aria-label="Закрити">×</button></div><div class="panel-grid"><a class="sample" href="project.html" target="_blank" rel="noopener"><div class="sample-opre project-preview"><span>Ваш проєкт</span><small>ДЕМОНСТРАЦІЙНИЙ САЙТ</small></div><div class="caption"><b>Ваш проєкт</b><span>Переглянути макет ↗</span></div></a></div></div>
+<div class="panel" id="sites-panel" popover aria-labelledby="sites-title">
+  <div class="panel-head"><h2 id="sites-title">Мої сайти</h2><button type="button" popovertarget="sites-panel" popovertargetaction="hide" aria-label="Закрити">×</button></div>
+  <div class="panel-grid">
+    <a class="sample site-sample" href="https://kirill46988.github.io/torq-garage-demo/" target="_blank" rel="noopener noreferrer">
+      <div class="site-shot torq-shot" aria-hidden="true"><div class="shot-brand">TORQ <small>GARAGE</small></div><div class="shot-copy">Твоя машина<br>в надійних <em>руках.</em></div><img src="/torq-garage-demo/assets/mercedes-hero-hd.png" alt="" loading="lazy" decoding="async"></div>
+      <div class="caption"><b>TORQ Garage</b><span>Відкрити сайт ↗</span></div>
+    </a>
+    <a class="sample site-sample" href="https://kirill46988.github.io/O-pre/opret/" target="_blank" rel="noopener noreferrer">
+      <div class="site-shot opre-shot" aria-hidden="true"><div class="shot-brand">O’pre<span>.</span></div><div class="shot-copy">Твій маленький <em>кавовий</em> ритуал.</div><img src="/O-pre/opret/assets/drink-hero.webp" alt="" loading="lazy" decoding="async"></div>
+      <div class="caption"><b>O’pre</b><span>Відкрити сайт ↗</span></div>
+    </a>
+  </div>
+</div>
 <div class="panel" id="design-panel" popover aria-labelledby="design-title"><div class="panel-head"><h2 id="design-title">Макети сторінок</h2><button type="button" popovertarget="design-panel" popovertargetaction="hide" aria-label="Закрити">×</button></div><div class="panel-grid">
 <article class="sample"><div class="cafe-full-preview"><div class="cafe-full-nav"><b>KAVA<span> / CLUB</span></b><span>МЕНЮ　 ПРО НАС</span></div><div class="cafe-full-copy"><span>КАВА, ЩО БУДИТЬ ІДЕЇ</span><h3>Твій ранок.<br>Твої правила.</h3><p>Обсмажуємо зерно. Створюємо настрій.</p></div><div class="cafe-full-art"><div class="coffee-cup"></div></div></div><div class="caption"><b>KAVA / CLUB</b><span>Концепція кав’ярні</span></div></article>
 <a class="sample" href="design.html" target="_blank" rel="noopener"><div class="porsche-frame"><iframe src="design.html" title="Попередній перегляд Porsche" tabindex="-1" sandbox=""></iframe></div><div class="caption"><b>DRIVE / Porsche</b><span>Відкрити макет ↗</span></div></a>
